@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สมัครสมาชิก</title>
+</head>
+<body>
+
+  <h1>สมัครสมาชิก</h1>
+  <p>*จำเป็นต้องกรอก</p>
+
+  <form action="#" method="post">
+    <table width="100%" cellpadding="8">
+      <tr>
+        <td width="50%" valign="top">
+          <p>
+            <label for="prefix">คำนำหน้า</label>
+            <label for="firstname">ชื่อ *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <select id="prefix" name="prefix">
+              <option value="คุณ">คุณ</option>
+              <option value="นาย">นาย</option>
+              <option value="นาง">นาง</option>
+              <option value="นางสาว">นางสาว</option>
+            </select>
+            <input type="text" id="firstname" name="firstname" placeholder="ชื่อ" required>
+          </p>
+
+          <p>
+            <label for="lastname">นามสกุล *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <input type="text" id="lastname" name="lastname" placeholder="นามสกุล" required>
+          </p>
+
+          <p>
+            <label for="phone">เบอร์โทรศัพท์ *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <input type="tel" id="phone" name="phone" placeholder="เบอร์โทรศัพท์" required>
+          </p>
+
+          <p>
+            <label for="email">อีเมล *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <input type="email" id="email" name="email" placeholder="อีเมล" required>
+          </p>
+
+          <p>
+            <label for="password">รหัสผ่าน *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <input type="password" id="password" name="password" placeholder="รหัสผ่าน" required>
+          </p>
+
+          <p>
+            <label for="confirm_password">ยืนยันรหัสผ่าน *</label>
+            <span>*จำเป็นต้องกรอก</span><br>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="ยืนยันรหัสผ่าน" required>
+          </p>
+        </td>
+
+        <td width="50%" valign="top">
+          <p>
+            <label>วันเกิด *จำเป็นต้องกรอก *</label>
+            <label for="gender">เพศ</label><br>
+            <select name="birth_day" required>
+              <option value="">วัน</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+              <option value="31">31</option>
+            </select>
+
+            <select name="birth_month" required>
+              <option value="">เดือน</option>
+              <option value="1">มกราคม</option>
+              <option value="2">กุมภาพันธ์</option>
+              <option value="3">มีนาคม</option>
+              <option value="4">เมษายน</option>
+              <option value="5">พฤษภาคม</option>
+              <option value="6">มิถุนายน</option>
+              <option value="7">กรกฎาคม</option>
+              <option value="8">สิงหาคม</option>
+              <option value="9">กันยายน</option>
+              <option value="10">ตุลาคม</option>
+              <option value="11">พฤศจิกายน</option>
+              <option value="12">ธันวาคม</option>
+            </select>
+
+            <select name="birth_year" required>
+              <option value="">ปี</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+              <option value="2020">2020</option>
+            </select>
+
+            <select id="gender" name="gender">
+              <option value="">เพศ</option>
+              <option value="male">ชาย</option>
+              <option value="female">หญิง</option>
+              <option value="other">ไม่ระบุ</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="captcha_input">โปรดพิมพ์ตามตัวอักษรที่แสดงอยู่ด้านล่าง *</label><br>
+            <input type="text" id="captcha_input" name="captcha_input" required><br>
+            <strong>a38D</strong>
+            <button type="reset">โหลด captcha ใหม่</button>
+          </p>
+
+        
+
+          <p>
+            <button type="submit">สมัครสมาชิก</button>
+          </p>
+
+          <p>
+           
+          </p>
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
