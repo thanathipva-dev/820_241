@@ -1,32 +1,38 @@
-let name1 = "Bew";
-const idcard = "125";
+/**
+ * &&
+ * ||
+ * ! not
+ */
 
-let age = 30;
-let price = 99.99;
+let number1 =10;
+let number2 =20;
 
-let isActive = true;
+let result = number1 > 5 && number2 < 10;
+console.log(result);
 
-name1 = 'test'
-idcard = "123";
-
-console.log(name1);
-console.log(idcard);
-
-let number1 = 5
-let number2 = 10
-
-let number3 = number1 + number2;
-console.log('number3: ' + number3);
-
-let number4 = 10;
-let number5 = 20;
-let condition = number4 < number5;
-console.log(condition);
-
-if (number4 > number5) {
-    console.log('number4 มากกว่า number5');
-} else{
-    console.log('number4 น้อยกว่า number5');
+let counter = 0;
+while(counter <= 10){
+    console.log("HI");
+    counter++;
 }
 
+for(let i = 0; i <= 9; i++){
+    console.log("HI");
+}
 
+let age = [10, 20, 30, 40, 50];
+console.log(age[0]);
+console.log(age[2]);
+
+age[0] = 15;
+console.log(age[0]);
+
+age.push(60);
+console.log(age);
+
+age.pop();
+console.log(age);
+
+let ages = [30, 10, 20, 50, 40];
+ages.sort();
+console.log(ages);
